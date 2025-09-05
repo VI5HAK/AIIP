@@ -8,16 +8,7 @@
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-[![GitHub stars](https://img.shields.io/github/stars/Adarshkumar24/ai-mock-interview-platform?style=social)](https://github.com/Adarshkumar24/ai-mock-interview-platform/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Adarshkumar24/ai-mock-interview-platform?style=social)](https://github.com/Adarshkumar24/ai-mock-interview-platform/network)
-[![GitHub issues](https://img.shields.io/github/issues/Adarshkumar24/ai-mock-interview-platform)](https://github.com/Adarshkumar24/ai-mock-interview-platform/issues)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
 **An AI-powered mock interview platform that helps job seekers practice and improve their interview skills with real-time feedback and comprehensive analytics.**
-
-**🌐 Live Demo: https://ai-mock-interview-platform-snowy-one.vercel.app**
-
-[🚀 Live Demo](https://ai-mock-interview-platform-snowy-one.vercel.app) • [📖 Documentation](#documentation) • [🐛 Report Bug](https://github.com/Adarshkumar24/ai-mock-interview-platform/issues) • [✨ Request Feature](https://github.com/Adarshkumar24/ai-mock-interview-platform/issues)
 
 </div>
 
@@ -245,63 +236,6 @@ See [📖 VERCEL_DEPLOYMENT.md](./VERCEL_DEPLOYMENT.md) for detailed deployment 
 
 ---
 
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
-
-[![Contributors](https://contrib.rocks/image?repo=Adarshkumar24/ai-mock-interview-platform)](https://github.com/Adarshkumar24/ai-mock-interview-platform/graphs/contributors)
-
-### **Development Setup**
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/amazing-feature`
-3. Commit your changes: `git commit -m 'Add amazing feature'`
-4. Push to the branch: `git push origin feature/amazing-feature`
-5. Open a Pull Request
-
----
-
-## 📊 Project Stats
-
-![GitHub repo size](https://img.shields.io/github/repo-size/Adarshkumar24/ai-mock-interview-platform)
-![GitHub code size](https://img.shields.io/github/languages/code-size/Adarshkumar24/ai-mock-interview-platform)
-![GitHub language count](https://img.shields.io/github/languages/count/Adarshkumar24/ai-mock-interview-platform)
-![GitHub top language](https://img.shields.io/github/languages/top/Adarshkumar24/ai-mock-interview-platform)
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgments
-
-- **[Google Gemini AI](https://ai.google.dev/)** - For AI-powered question generation
-- **[Clerk](https://clerk.com/)** - For seamless authentication
-- **[Firebase](https://firebase.google.com/)** - For backend services
-- **[shadcn/ui](https://ui.shadcn.com/)** - For beautiful UI components
-- **[Lucide](https://lucide.dev/)** - For comprehensive icon library
-
----
-
-## 📞 Support
-
-- 📖 **Documentation**: [Wiki](https://github.com/Adarshkumar24/ai-mock-interview-platform/wiki)
-- 🐛 **Issues**: [GitHub Issues](https://github.com/Adarshkumar24/ai-mock-interview-platform/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/Adarshkumar24/ai-mock-interview-platform/discussions)
-
----
-
-<div align="center">
-
-**Built with ❤️ by [Adarsh Kumar](https://github.com/Adarshkumar24)**
-
-⭐ Star this repository if it helped you!
-
-![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red.svg)
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Adarshkumar24.ai-mock-interview-platform)
-
-<!-- Repository updated: 2025-08-21 -->
+**Built with ❤️ by [Vishak P](https://github.com/VI5HAK)**
 
 </div>
